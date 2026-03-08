@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo install --fix)",
+      "Bash(npm install)",
+      "Bash(npm view expo-device versions --json)",
+      "Bash(npm view expo-notifications versions --json)",
+      "Bash(npm view expo@~54.0.0 peerDependencies)",
+      "Bash(npm view @react-navigation/stack@7 peerDependencies)",
+      "Bash(npx expo install react-native-gesture-handler)",
+      "Bash(npm install --save-dev babel-preset-expo)",
+      "Bash(npm install react-native-vector-icons)",
+      "Bash(gh auth status)",
+      "Bash(git --version)",
+      "Bash(git init)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"Initial commit: Meus Remédios app\")"
+    ]
+  }
+}

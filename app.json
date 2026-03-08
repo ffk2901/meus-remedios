@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Meus Remédios",
+    "slug": "medlembrete",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4A90D9"
+    },
+    "android": {
+      "package": "com.meusremedios.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#4A90D9"
+      },
+      "permissions": [
+        "NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.meusremedios.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Precisamos da sua localização para encontrar farmácias próximas.",
+        "NSCameraUsageDescription": "Usamos a câmera para ler o rótulo do remédio automaticamente."
+      }
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
